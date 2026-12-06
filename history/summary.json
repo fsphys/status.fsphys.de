@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 1282,
-    "timeDay": 1584,
-    "timeWeek": 1514,
-    "timeMonth": 1608,
+    "timeDay": 1454,
+    "timeWeek": 1520,
+    "timeMonth": 1592,
     "timeYear": 1345,
     "dailyMinutesDown": {
       "2026-05-07": 170
@@ -30,10 +30,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 1239,
-    "timeDay": 1504,
-    "timeWeek": 1436,
-    "timeMonth": 1585,
+    "time": 1238,
+    "timeDay": 1366,
+    "timeWeek": 1432,
+    "timeMonth": 1567,
     "timeYear": 1298,
     "dailyMinutesDown": {
       "2026-05-07": 169
@@ -45,7 +45,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/fsmm.physik.kit.edu.ico",
     "slug": "fs-mattermost",
     "status": "down",
-    "uptime": "67.44%",
+    "uptime": "67.41%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -56,7 +56,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-05": 288,
+      "2026-12-06": 262,
+      "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -419,8 +420,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   },
   {
@@ -435,10 +435,10 @@
     "uptimeMonth": "97.70%",
     "uptimeYear": "99.81%",
     "time": 968,
-    "timeDay": 1099,
-    "timeWeek": 904,
-    "timeMonth": 948,
-    "timeYear": 958,
+    "timeDay": 795,
+    "timeWeek": 900,
+    "timeMonth": 941,
+    "timeYear": 956,
     "dailyMinutesDown": {
       "2026-11-18": 1007
     }
@@ -454,10 +454,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 727,
-    "timeDay": 660,
-    "timeWeek": 639,
-    "timeMonth": 692,
+    "time": 726,
+    "timeDay": 679,
+    "timeWeek": 656,
+    "timeMonth": 684,
     "timeYear": 716,
     "dailyMinutesDown": {}
   },
@@ -472,11 +472,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 525,
-    "timeDay": 802,
-    "timeWeek": 856,
-    "timeMonth": 826,
-    "timeYear": 629,
+    "time": 526,
+    "timeDay": 798,
+    "timeWeek": 850,
+    "timeMonth": 824,
+    "timeYear": 630,
     "dailyMinutesDown": {}
   }
 ]
